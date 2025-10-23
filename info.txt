@@ -1,0 +1,2 @@
+chmod +x enterprise-audit-V4.sh
+sudo ./enterprise-audit-V4.sh
